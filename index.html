@@ -271,6 +271,28 @@
             <li><strong>Travail en équipe :</strong> Combinaison de scripts développés avec mon collègue pour un processus automatisé et fluide.</li>
           </ul>
         </article>
+        <article class="project-card">
+          <h3>Déploiement d’une infrastructure réseau multi-VLAN et services critiques (GSB3)</h3>
+
+          <h4>Contexte / Objectif</h4>
+          <p>Dans le cadre de mon BTS SIO option SISR, j'ai conçu et déployé une architecture réseau segmentée en environnement virtualisé. L'objectif était d'isoler les flux entre postes clients et serveurs tout en assurant la résolution DNS, l'hébergement web et la préparation de l'attribution dynamique des adresses IP.</p>
+
+          <h4>Principales réalisations</h4>
+          <ul>
+            <li><strong>Segmentation et routage :</strong> Mise en place du VLAN 97 pour les clients et services d'infrastructure et du VLAN 98 pour l'hébergement web. Une passerelle Linux assure le routage inter-VLAN avec ip_forward ainsi que la translation d'adresses par NAT/Masquerading.</li>
+            <li><strong>Service DNS :</strong> Configuration de BIND sur Rocky Linux (192.168.97.11) comme serveur maître de la zone locale gsb3.local, avec les enregistrements SOA, NS et A pour accéder aux ressources, notamment www.gsb3.local.</li>
+            <li><strong>Hébergement web :</strong> Déploiement d'Apache sur Fedora (192.168.98.10) pour héberger l'application intranet et la rendre accessible aux clients à travers le routeur.</li>
+            <li><strong>Clients et sécurité :</strong> Intégration de postes Debian et Windows, configuration de firewalld pour autoriser uniquement les flux légitimes (DNS, HTTP/HTTPS) et préparation de l'automatisation via un serveur DHCP.</li>
+            <li><strong>Validation :</strong> Vérification de la résolution DNS depuis l'ensemble du parc client et de l'accès fluide à l'application web entre VLAN, avec maintien des règles de filtrage actives et sans interruption de service.</li>
+          </ul>
+
+          <h4>Compétences développées</h4>
+          <ul>
+            <li><strong>Administration système :</strong> Gestion de Rocky Linux, Fedora, Debian et Windows, des services avec systemd et configuration en ligne de commande.</li>
+            <li><strong>Réseaux :</strong> Adressage IPv4, découpage en VLAN, routage inter-VLAN, DNS et dépannage avec ping, nslookup, ss et ip.</li>
+            <li><strong>Sécurité :</strong> Durcissement des accès par pare-feu firewalld, filtrage des flux et isolation des environnements.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
